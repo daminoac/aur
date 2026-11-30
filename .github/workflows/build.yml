@@ -12,8 +12,19 @@ jobs:
       - name: Arch Linux PKGBUILD Package
         uses: heyhusen/archlinux-package-action@v3.0.1
         with:
-          path: kgamma,kwin-x11,wacomtablet
-          flags: -s --noconfirm
+          path: kgamma
+          aur: true
+
+      - name: Arch Linux PKGBUILD Package
+        uses: heyhusen/archlinux-package-action@v3.0.1
+        with:
+          path: kwin-x11
+          aur: true
+
+      - name: Arch Linux PKGBUILD Package
+        uses: heyhusen/archlinux-package-action@v3.0.1
+        with:
+          path: wacomtablet
           aur: true
 
       - name: Upload Arch Package
